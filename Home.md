@@ -1,4 +1,4 @@
-# Columbia University MS. Applied Analytics Machine Learning Course
+## Columbia University MS. Applied Analytics Machine Learning Course
 
 I worked two semesters as a Teaching Assistant for Machine Learning course for MS.AA program at Columbia University in 2017.
 
